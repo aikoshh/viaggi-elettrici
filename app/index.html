@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self' https://api.heigit.org; object-src 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#00643c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Viaggi elettrici">
+  <title>Viaggi elettrici</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Viaggi elettrici</h1>
+  </header>
+
+  <main>
+    <section id="view-trip">
+      <form id="trip-form" novalidate>
+        <div class="route-fields">
+          <label for="from">Partenza</label>
+          <input id="from" autocomplete="off" placeholder="Via e comune" enterkeyhint="next">
+          <button type="button" id="locate" class="link">Usa la mia posizione</button>
+          <div id="from-choices" class="choices"></div>
+          <button type="button" id="add-via" class="link">Aggiungi una tappa intermedia</button>
+          <div id="via-row" hidden>
+            <label for="via">Tappa intermedia</label>
+            <input id="via" autocomplete="off" placeholder="Via e comune" enterkeyhint="next">
+            <p class="hint">Tutti i percorsi passeranno da qui: così scegli tu la strada da fare.</p>
+            <button type="button" id="remove-via" class="link">Togli la tappa</button>
+            <div id="via-choices" class="choices"></div>
+          </div>
+          <label for="to">Arrivo</label>
+          <input id="to" autocomplete="off" placeholder="Via e comune" enterkeyhint="done">
+          <div id="to-choices" class="choices"></div>
+        </div>
+
+        <label for="model">La tua auto</label>
+        <select id="model"></select>
+        <p id="model-note" class="hint"></p>
+
+        <div class="trio">
+          <div><label for="startPct">Parto con</label><span class="unit"><input id="startPct" inputmode="numeric">%</span></div>
+          <div><label for="minStopPct">Minimo alle soste</label><span class="unit"><input id="minStopPct" inputmode="numeric">%</span></div>
+          <div><label for="minDestPct">Minimo all'arrivo</label><span class="unit"><input id="minDestPct" inputmode="numeric">%</span></div>
+        </div>
+
+        <label for="style">Consumo</label>
+        <select id="style">
+          <option value="prudente">Prudente (+15%: freddo, pioggia, andatura veloce)</option>
+          <option value="normale">Normale</option>
+          <option value="personalizzato">Lo scrivo io</option>
+        </select>
+        <div id="custom-row" hidden>
+          <label for="customWhPerKm">Consumo medio</label>
+          <span class="unit"><input id="customWhPerKm" inputmode="numeric">Wh/km</span>
+        </div>
+
+        <button type="submit" id="submit" class="primary">Calcola il viaggio</button>
+      </form>
+
+      <p id="status" role="status" aria-live="polite"></p>
+      <div id="excluded" hidden></div>
+      <div id="results"></div>
+      <div id="detail"></div>
+    </section>
+
+    <section id="view-map" hidden>
+      <div id="map"></div>
+      <p id="map-note" class="hint"></p>
+      <p id="map-legend" class="hint" hidden>Blu: il percorso scelto. Grigi tratteggiati: alternative. Toccane uno per sceglierlo.</p>
+    </section>
+
+    <section id="view-settings" hidden>
+      <h2>Chiave per i percorsi</h2>
+      <p>Per calcolare i percorsi serve una chiave gratuita personale di openrouteservice. Registrati su
+        <a href="https://account.heigit.org" target="_blank" rel="noopener">account.heigit.org</a>,
+        crea la chiave e incollala qui. Resta solo su questo telefono.</p>
+      <label for="orsKey">La tua chiave</label>
+      <input id="orsKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+
+      <h2>Tariffa di ricarica</h2>
+      <p>È una tua stima. Il prezzo vero di ogni stazione si legge nell'app Tesla.</p>
+      <label for="eurPerKWh">Tariffa indicativa</label>
+      <span class="unit"><input id="eurPerKWh" inputmode="decimal" placeholder="0,50">€/kWh</span>
+      <p id="tariff-date" class="hint"></p>
+
+      <button type="button" id="save-settings" class="primary">Salva</button>
+      <p id="settings-status" role="status" aria-live="polite"></p>
+
+      <h2>Cosa viene inviato</h2>
+      <p>Per calcolare il viaggio, gli indirizzi e la posizione di partenza (solo se la chiedi) vanno a openrouteservice, di HeiGIT.
+        La mappa chiede a OpenStreetMap le immagini della zona che guardi. Non ci sono altri invii.</p>
+
+      <h2>Fonti e limiti</h2>
+      <p>Supercharger e mappa: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>,
+        dati con <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">licenza ODbL</a>
+        (<a href="data/superchargers.json" target="_blank" rel="noopener">elenco usato dall'app</a>).
+        Percorsi: <a href="https://openrouteservice.org" target="_blank" rel="noopener">openrouteservice by HeiGIT</a>.</p>
+      <p id="stations-date"></p>
+      <p>L'app non conosce i posti liberi, il traffico né i prezzi del momento. Consumi, tempi di ricarica e costi sono stime.
+        Non è un prodotto Tesla.</p>
+    </section>
+  </main>
+
+  <nav>
+    <button type="button" data-view="trip" aria-current="page">Viaggio</button>
+    <button type="button" data-view="map">Mappa</button>
+    <button type="button" data-view="settings">Impostazioni</button>
+  </nav>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

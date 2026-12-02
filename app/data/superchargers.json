@@ -1,0 +1,879 @@
+{
+ "updatedAt": "2026-11-30",
+ "attribution": "© OpenStreetMap contributors",
+ "license": "ODbL 1.0 - https://opendatacommons.org/licenses/odbl/1-0/",
+ "stations": [
+  {
+   "id": "node/3081365538",
+   "name": "Dorno Supercharger Est",
+   "lat": 45.1472319,
+   "lon": 8.9912095,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3081365539",
+   "name": "Dorno Supercharger Ovest",
+   "lat": 45.1477258,
+   "lon": 8.9906229,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3280925951",
+   "name": "Verona Supercharger",
+   "lat": 45.4123474,
+   "lon": 10.9701856,
+   "stalls": 10,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3281030556",
+   "name": "Modena Supercharger",
+   "lat": 44.5742214,
+   "lon": 10.9812244,
+   "stalls": 12,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3596144426",
+   "name": "Arezzo Supercharger",
+   "lat": 43.4367682,
+   "lon": 11.7795842,
+   "stalls": 24,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3918525558",
+   "name": "Melegnano Supercharger",
+   "lat": 45.3483911,
+   "lon": 9.2821069,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/3918525559",
+   "name": "Palmanova Supercharger",
+   "lat": 45.8842108,
+   "lon": 13.3449528,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "node/4100673761",
+   "name": "Campogalliano Supercharger",
+   "lat": 44.6866548,
+   "lon": 10.8513529,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/4216961862",
+   "name": "Magliano Sabina Supercharger",
+   "lat": 42.3720795,
+   "lon": 12.4716074,
+   "stalls": 12,
+   "powerKW": 150
+  },
+  {
+   "id": "node/4243973705",
+   "name": "Brenner - Brennero Supercharger",
+   "lat": 46.9954442,
+   "lon": 11.5020694,
+   "stalls": 24,
+   "powerKW": 250
+  },
+  {
+   "id": "node/4277997935",
+   "name": "Cavaglià Supercharger",
+   "lat": 45.3894107,
+   "lon": 8.130037,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/4277997936",
+   "name": "Forte dei Marmi Supercharger",
+   "lat": 43.9564848,
+   "lon": 10.194557,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "node/4306337206",
+   "name": "Fano Supercharger",
+   "lat": 43.8028288,
+   "lon": 13.0153633,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "node/4352181020",
+   "name": "Ceprano Supercharger",
+   "lat": 41.544251,
+   "lon": 13.5119364,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/4890217219",
+   "name": "Cerignola Supercharger",
+   "lat": 41.3063508,
+   "lon": 15.8996225,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/5120696586",
+   "name": "Morano Calabro Supercharger",
+   "lat": 39.8760512,
+   "lon": 16.0648778,
+   "stalls": 4,
+   "powerKW": 150
+  },
+  {
+   "id": "node/5458446256",
+   "name": "Supercharger Trento",
+   "lat": 46.1116624,
+   "lon": 11.0917558,
+   "stalls": 10,
+   "powerKW": 150
+  },
+  {
+   "id": "node/5548656580",
+   "name": "Firenze Supercharger",
+   "lat": 43.8102365,
+   "lon": 11.1779644,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/6547741735",
+   "name": "Moncalieri Supercharger",
+   "lat": 44.9733201,
+   "lon": 7.7301547,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "node/6683527641",
+   "name": "San Giovanni Teatino Supercharger",
+   "lat": 42.3992539,
+   "lon": 14.1639891,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/6919067435",
+   "name": "Torri di Quartesolo Supercharger",
+   "lat": 45.508487,
+   "lon": 11.6261092,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "node/7319250970",
+   "name": "Tesla Supercharger",
+   "lat": 39.9499315,
+   "lon": 18.0325828,
+   "stalls": 2,
+   "powerKW": null
+  },
+  {
+   "id": "node/7797493647",
+   "name": "Borca di Cadore Supercharger",
+   "lat": 46.4353521,
+   "lon": 12.2226931,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8176211428",
+   "name": "Tarquinia Supercharger",
+   "lat": 42.1831685,
+   "lon": 11.7878595,
+   "stalls": 10,
+   "powerKW": 150
+  },
+  {
+   "id": "node/8176235814",
+   "name": "Grosseto Supercharger",
+   "lat": 42.7891628,
+   "lon": 11.1157535,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8296131641",
+   "name": "Forlì Supercharger",
+   "lat": 44.2430358,
+   "lon": 12.0814736,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8296199094",
+   "name": "Imperia Supercharger",
+   "lat": 43.8925558,
+   "lon": 8.0390963,
+   "stalls": 10,
+   "powerKW": 150
+  },
+  {
+   "id": "node/8296286424",
+   "name": "Arese Supercharger",
+   "lat": 45.5613207,
+   "lon": 9.0561469,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8498024900",
+   "name": "Adda Nord Supercharger",
+   "lat": 45.5115441,
+   "lon": 9.6348485,
+   "stalls": 4,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8498042205",
+   "name": "Adda Sud Supercharger",
+   "lat": 45.5106872,
+   "lon": 9.6361919,
+   "stalls": 4,
+   "powerKW": 250
+  },
+  {
+   "id": "node/8882192024",
+   "name": "Roma West Supercharger",
+   "lat": 41.8159994,
+   "lon": 12.4009774,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9127166003",
+   "name": "Brindisi Supercharger",
+   "lat": 40.6198132,
+   "lon": 17.9026029,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9141343670",
+   "name": "Catania North Supercharger",
+   "lat": 37.551578,
+   "lon": 15.0667801,
+   "stalls": 4,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9141896771",
+   "name": "Oristano Supercharger",
+   "lat": 39.8900945,
+   "lon": 8.5998085,
+   "stalls": 4,
+   "powerKW": 150
+  },
+  {
+   "id": "node/9141900391",
+   "name": "Mercato San Severino Supercharger",
+   "lat": 40.7719974,
+   "lon": 14.7459577,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "node/9142096682",
+   "name": "Piacenza Supercharger",
+   "lat": 45.0403264,
+   "lon": 9.751801,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9142208252",
+   "name": "Occhiobello Supercharger",
+   "lat": 44.9188515,
+   "lon": 11.5940751,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9142261998",
+   "name": "Mogliano Veneto Supercharger",
+   "lat": 45.5846944,
+   "lon": 12.2872183,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9142412433",
+   "name": "Olbia Supercharger",
+   "lat": 40.9068953,
+   "lon": 9.5159867,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9142429976",
+   "name": "Palmi Supercharger",
+   "lat": 38.3669564,
+   "lon": 15.8695713,
+   "stalls": 4,
+   "powerKW": 150
+  },
+  {
+   "id": "node/9334448338",
+   "name": "Cueno Supercharger",
+   "lat": 44.420824,
+   "lon": 7.5512237,
+   "stalls": 2,
+   "powerKW": 150
+  },
+  {
+   "id": "node/9677384152",
+   "name": "Montenero di Bisaccia Supercharger",
+   "lat": 42.0624346,
+   "lon": 14.7789557,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9870201389",
+   "name": "Perugia Sud Supercharger",
+   "lat": 43.0463274,
+   "lon": 12.4080529,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/9924238928",
+   "name": "Torino Grugliasco Supercharger",
+   "lat": 45.0586182,
+   "lon": 7.6125978,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10567560547",
+   "name": "Alessandria Supercharger",
+   "lat": 44.9166687,
+   "lon": 8.5996291,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10567615818",
+   "name": "Valli di Carnia Supercharger",
+   "lat": 46.3681139,
+   "lon": 13.0730009,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10572802227",
+   "name": "Bardonecchia Supercharger",
+   "lat": 45.0822597,
+   "lon": 6.7111874,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10573235998",
+   "name": "Vicolungo Supercharger",
+   "lat": 45.467501,
+   "lon": 8.4622314,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10589526538",
+   "name": "Palermo East Supercharger",
+   "lat": 38.0896627,
+   "lon": 13.4098037,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10589534631",
+   "name": "Napoli North Supercharger",
+   "lat": 40.9331657,
+   "lon": 14.3573924,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916361",
+   "name": "Rimini Supercharger",
+   "lat": 44.0406892,
+   "lon": 12.5892779,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916362",
+   "name": "Porto Sant'Elpidio Supercharger",
+   "lat": 43.2322731,
+   "lon": 13.749851,
+   "stalls": 4,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916363",
+   "name": "Parma North Supercharger",
+   "lat": 44.8211145,
+   "lon": 10.3364557,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916364",
+   "name": "Grandate Supercharger",
+   "lat": 45.7689646,
+   "lon": 9.0568636,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916365",
+   "name": "Bologna - Casalecchio di Reno Supercharger",
+   "lat": 44.4837496,
+   "lon": 11.268051,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916366",
+   "name": "Serravalle Scrivia Supercharger",
+   "lat": 44.7357691,
+   "lon": 8.8398126,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916367",
+   "name": "Genova North Supercharger",
+   "lat": 44.4704264,
+   "lon": 8.9008275,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10657916368",
+   "name": "Supercharger Vado Ligure",
+   "lat": 44.2653604,
+   "lon": 8.4252234,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/10998267270",
+   "name": "Mondovì Supercharger",
+   "lat": 44.4196573,
+   "lon": 7.8499707,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/11054538587",
+   "name": "Barberino di Mugello Supercharger",
+   "lat": 43.9841647,
+   "lon": 11.2158058,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/11850986597",
+   "name": "Tesla Supercharger",
+   "lat": 46.0870489,
+   "lon": 13.179803,
+   "stalls": 8,
+   "powerKW": null
+  },
+  {
+   "id": "node/11897072440",
+   "name": "Moncalieri Supercharger",
+   "lat": 44.9833587,
+   "lon": 7.7072645,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/11948521495",
+   "name": "Bressanone Supercharger",
+   "lat": 46.75908,
+   "lon": 11.6380936,
+   "stalls": 10,
+   "powerKW": 250
+  },
+  {
+   "id": "node/11972175069",
+   "name": "Padova Supercharger",
+   "lat": 45.4543365,
+   "lon": 11.8562809,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12046939671",
+   "name": "Conegliano Supercharger",
+   "lat": 45.8801868,
+   "lon": 12.3171389,
+   "stalls": 8,
+   "powerKW": 350
+  },
+  {
+   "id": "node/12117426582",
+   "name": "Bolzano Supercharger",
+   "lat": 46.4863904,
+   "lon": 11.3364287,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12296003479",
+   "name": "Mantova Supercharger",
+   "lat": 45.0865819,
+   "lon": 10.8562549,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12506650593",
+   "name": "Settimo Torinese Supercharger",
+   "lat": 45.1272443,
+   "lon": 7.7366837,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12653331264",
+   "name": "Noventa di Piave Supercharger",
+   "lat": 45.6671917,
+   "lon": 12.5373771,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12753813374",
+   "name": "Tesla Supercharger",
+   "lat": 45.2024385,
+   "lon": 7.8964959,
+   "stalls": null,
+   "powerKW": null
+  },
+  {
+   "id": "node/12879654086",
+   "name": "San Giuliano Milanese Supercharger",
+   "lat": 45.3887702,
+   "lon": 9.2588176,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12879707987",
+   "name": "Vogogna Tesla Supercharger",
+   "lat": 46.0241095,
+   "lon": 8.2785478,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12879726717",
+   "name": "Supercharger Milan, Italy",
+   "lat": 45.4780181,
+   "lon": 9.1542478,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12880776099",
+   "name": "Rovereto Supercharger",
+   "lat": 45.856318,
+   "lon": 11.001823,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12880878789",
+   "name": "Roma Supercharger",
+   "lat": 41.9025015,
+   "lon": 12.4388202,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12880959950",
+   "name": "San Benedetto del Tronto Supercharger",
+   "lat": 42.8967629,
+   "lon": 13.8836057,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12881007614",
+   "name": "Napoli Supercharger",
+   "lat": 40.8360579,
+   "lon": 14.1908931,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/12987354645",
+   "name": "Mestre Tesla Supercharger",
+   "lat": 45.5123737,
+   "lon": 12.229915,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13009847775",
+   "name": "Agrate Brianza Supercharger",
+   "lat": 45.5673293,
+   "lon": 9.3623706,
+   "stalls": 14,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13019413496",
+   "name": "Ronchi dei Legionari Supercharger",
+   "lat": 45.8403227,
+   "lon": 13.487832,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13046583318",
+   "name": "Rovereto Supercharger",
+   "lat": 45.8688179,
+   "lon": 11.0140567,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13168106593",
+   "name": "Avio Supercharger",
+   "lat": 45.7305773,
+   "lon": 10.9391752,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13358245843",
+   "name": "Busto Arsizio Supercharger",
+   "lat": 45.6343432,
+   "lon": 8.8358112,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13556633893",
+   "name": "Castelnuovo del Garda Supercharger",
+   "lat": 45.4231447,
+   "lon": 10.7110307,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13556671837",
+   "name": "Fabro Supercharger",
+   "lat": 42.873756,
+   "lon": 12.0219642,
+   "stalls": 14,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13606502184",
+   "name": "Reggio Supercharger",
+   "lat": 44.7161619,
+   "lon": 10.6363112,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13836631537",
+   "name": "Roma North Supercharger",
+   "lat": 41.969667,
+   "lon": 12.5406297,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "node/13945942618",
+   "name": "Andora Supercharger",
+   "lat": 43.9627638,
+   "lon": 8.1428365,
+   "stalls": 8,
+   "powerKW": null
+  },
+  {
+   "id": "node/14095517724",
+   "name": "Eboli Supercharger",
+   "lat": 40.606858,
+   "lon": 15.0588513,
+   "stalls": 8,
+   "powerKW": null
+  },
+  {
+   "id": "node/14323361742",
+   "name": "Tesla Supercharger V4",
+   "lat": 42.271685,
+   "lon": 12.5282776,
+   "stalls": null,
+   "powerKW": null
+  },
+  {
+   "id": "way/1122438114",
+   "name": "Tesla Supercharger",
+   "lat": 44.1175092,
+   "lon": 9.9458212,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1299038479",
+   "name": "Tesla Supercharger",
+   "lat": 40.9480664,
+   "lon": 14.4891396,
+   "stalls": 8,
+   "powerKW": null
+  },
+  {
+   "id": "way/1299462038",
+   "name": "Supercharger Bergamo Dalmine",
+   "lat": 45.6523078,
+   "lon": 9.6190048,
+   "stalls": 20,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1320958912",
+   "name": "Brescia Supercharger",
+   "lat": 45.532309,
+   "lon": 10.1647979,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1323398937",
+   "name": "Telgate Supercharger",
+   "lat": 45.6332005,
+   "lon": 9.8520054,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1391573251",
+   "name": "Fidenza Supercharger",
+   "lat": 44.8819212,
+   "lon": 10.0941257,
+   "stalls": 12,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1391575133",
+   "name": "Fiume Veneto Supercharger",
+   "lat": 45.9459727,
+   "lon": 12.7240652,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1391589931",
+   "name": "Teramo Supercharger",
+   "lat": 42.6827481,
+   "lon": 13.7601291,
+   "stalls": 4,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1412981621",
+   "name": "Sondrio Supercharger",
+   "lat": 46.1646074,
+   "lon": 9.6773382,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "way/1422873778",
+   "name": "Varazze Supercharger",
+   "lat": 44.3516821,
+   "lon": 8.5654829,
+   "stalls": 16,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1456694296",
+   "name": "Supercharger Lodi, Italy",
+   "lat": 45.2766673,
+   "lon": 9.4586539,
+   "stalls": 8,
+   "powerKW": null
+  },
+  {
+   "id": "way/1505268877",
+   "name": "Brescia Via della Volta Supercharger",
+   "lat": 45.5065481,
+   "lon": 10.2327807,
+   "stalls": 12,
+   "powerKW": null
+  },
+  {
+   "id": "way/1506423220",
+   "name": "Tesla Supercharger",
+   "lat": 43.5497695,
+   "lon": 10.3395965,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "way/1507816447",
+   "name": "Tesla Supercharger Carosello Carugate",
+   "lat": 45.5446281,
+   "lon": 9.3276123,
+   "stalls": 8,
+   "powerKW": 250
+  },
+  {
+   "id": "relation/19791573",
+   "name": "Carsoli Oricola Supercharger",
+   "lat": 42.0821399,
+   "lon": 13.0603839,
+   "stalls": 8,
+   "powerKW": 150
+  },
+  {
+   "id": "relation/21571785",
+   "name": "Affi Supercharger",
+   "lat": 45.5512726,
+   "lon": 10.7872648,
+   "stalls": 24,
+   "powerKW": 250
+  },
+  {
+   "id": "relation/21700712",
+   "name": "Supercharger Aosta, Italy - A5 dir. Torino",
+   "lat": 45.7372582,
+   "lon": 7.3724184,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "relation/21700713",
+   "name": "Supercharger Aosta, Italy - A5 dir. Mont-Blanc",
+   "lat": 45.7372645,
+   "lon": 7.3725167,
+   "stalls": 6,
+   "powerKW": 150
+  },
+  {
+   "id": "relation/21700714",
+   "name": "Supercharger Aosta, Italy - off highway",
+   "lat": 45.7370797,
+   "lon": 7.3724305,
+   "stalls": 4,
+   "powerKW": 150
+  }
+ ]
+}

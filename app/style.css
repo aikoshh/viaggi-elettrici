@@ -1,0 +1,139 @@
+/* Il viaggio come una striscia autostradale: verde per la strada, ambra per l'energia aggiunta. */
+:root {
+  color-scheme: light dark;
+  --road: #00643c;
+  --on-road: #ffffff;
+  --accent: #00643c;
+  --charge: #e9a800;
+  --alert: #a8231b;
+  --paper: #f4f7f5;
+  --surface: #ffffff;
+  --ink: #14221b;
+  --soft: #51635a;
+  --line: #cfdad4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #55c795;
+    --charge: #ffc533;
+    --alert: #ff8a80;
+    --paper: #121916;
+    --surface: #1c2521;
+    --ink: #eaf1ed;
+    --soft: #a3b5ac;
+    --line: #34433c;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 1rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+}
+header {
+  background: var(--road);
+  color: var(--on-road);
+  padding: calc(.75rem + env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) .75rem max(1rem, env(safe-area-inset-left));
+}
+h1 { font-size: 1.25rem; margin: 0 auto; max-width: 40rem; letter-spacing: -.01em; }
+h2 { font-size: 1.1rem; margin: 1.75rem 0 .5rem; }
+main { max-width: 40rem; margin: 0 auto; padding: 1rem max(1rem, env(safe-area-inset-right)) 1rem max(1rem, env(safe-area-inset-left)); }
+a { color: var(--accent); }
+
+label { display: block; font-weight: 600; font-size: .9rem; margin: .9rem 0 .25rem; }
+input, select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  font: inherit; /* almeno 16px: iOS non ingrandisce la pagina */
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+:focus-visible { outline: 3px solid var(--charge); outline-offset: 2px; }
+button { font: inherit; cursor: pointer; min-height: 2.75rem; }
+button:disabled { opacity: .6; cursor: progress; }
+.primary {
+  width: 100%; margin-top: 1.25rem; font-weight: 700;
+  background: var(--road); color: var(--on-road); border: 0; border-radius: .5rem;
+}
+.link { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-align: left; }
+.secondary { background: var(--surface); color: var(--accent); border: 1px solid var(--accent); border-radius: .5rem; padding: .4rem .9rem; }
+.hint { color: var(--soft); font-size: .85rem; margin: .35rem 0 0; }
+
+.choices:not(:empty) { margin-top: .35rem; }
+.choices button {
+  display: block; width: 100%; text-align: left; padding: .5rem .75rem; color: inherit;
+  background: var(--surface); border: 1px solid var(--accent); border-radius: .5rem; margin-top: .35rem;
+}
+
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; align-items: end; }
+.unit { display: flex; align-items: center; gap: .35rem; color: var(--soft); }
+.unit input { flex: 1; min-width: 0; color: var(--ink); }
+
+#status { margin: 1rem 0 0; font-weight: 600; }
+#status:empty { margin: 0; }
+#status.error, #settings-status.error { color: var(--alert); }
+.notice { border-left: 4px solid var(--charge); padding: .25rem 0 .25rem .75rem; margin: .75rem 0; }
+
+/* Confronto fra percorsi */
+.option {
+  display: block; width: 100%; text-align: left; color: inherit; padding: .75rem;
+  background: var(--surface); border: 2px solid var(--line); border-radius: .75rem; margin-top: .6rem;
+}
+.option[aria-pressed="true"] { border-color: var(--accent); }
+.option-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.option-time { font-size: 1.5rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.option dl { display: grid; grid-template-columns: 1fr 1fr; gap: .1rem .75rem; margin: .35rem 0 0; font-size: .9rem; }
+.option dl div { display: flex; justify-content: space-between; gap: .5rem; }
+.option dl div:nth-child(5) { grid-column: 1 / -1; }
+.option dt { color: var(--soft); }
+.option dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+/* Striscia del viaggio */
+.strip { list-style: none; margin: 1rem 0; padding: 0; }
+.strip > li { position: relative; padding: 0 0 1.5rem 2.25rem; }
+.strip > li::before { content: ""; position: absolute; left: .6rem; top: .3rem; bottom: -.3rem; width: .55rem; background: var(--road); }
+.strip > li:last-child::before { display: none; }
+.strip > li::after {
+  content: ""; position: absolute; left: .25rem; top: .2rem; width: 1.25rem; height: 1.25rem;
+  border-radius: 50%; background: var(--surface); border: .3rem solid var(--road);
+}
+.strip > li.stop::after { border-color: var(--charge); }
+.strip h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.strip p { margin: .25rem 0 0; }
+.strip > li.via::after { border-color: var(--soft); }
+#add-via { margin-top: .9rem; }
+#via-row .link { margin-top: .5rem; }
+.strip .km { color: var(--soft); font-size: .9rem; font-variant-numeric: tabular-nums; }
+
+.battery {
+  display: flex; height: .9rem; margin-top: .5rem; overflow: hidden;
+  border: 1px solid var(--soft); border-radius: .25rem; background: var(--surface);
+}
+.battery .have { background: var(--accent); }
+.battery .added { background: repeating-linear-gradient(135deg, var(--charge) 0 5px, transparent 5px 7px); }
+
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.tariff { display: flex; gap: .5rem; align-items: center; }
+.tariff input { max-width: 8rem; }
+
+#map { height: calc(100dvh - 16rem - env(safe-area-inset-top) - env(safe-area-inset-bottom)); min-height: 18rem; border-radius: .75rem; }
+.leaflet-container { font: inherit; font-size: .8rem; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { color: #14221b; }
+
+nav {
+  position: fixed; inset: auto 0 0 0; z-index: 1000; display: grid; grid-template-columns: repeat(3, 1fr);
+  background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom);
+}
+nav button { min-height: 3.5rem; background: none; border: 0; border-top: .25rem solid transparent; color: var(--soft); }
+nav button[aria-current="page"] { color: var(--ink); font-weight: 700; border-top-color: var(--accent); }
+
+@media (max-width: 22rem) { .trio, .option dl { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
