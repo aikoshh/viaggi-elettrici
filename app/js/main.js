@@ -4,6 +4,7 @@ import { createOrs } from './ors.js';
 import { planAllRoutes, chargeCost } from './trip.js';
 import { loadSettings, saveSettings, parseNumber, toWholePercent, LIMITS } from './store.js';
 import { createMap } from './map.js';
+import { recoverKey, saveEverywhere, browserStores, askForPersistence, isInstalled } from './keep.js';
 import { h, renderResults, renderDetail, date, km, duration } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
@@ -267,9 +268,23 @@ $('remove-via').addEventListener('click', () => {
 $('model').addEventListener('change', () => { persist({ modelId: $('model').value }); showModelNote(); clearResults(); });
 $('style').addEventListener('change', () => { $('custom-row').hidden = $('style').value !== 'personalizzato'; });
 $('trip-form').addEventListener('submit', (event) => { event.preventDefault(); calculate(); });
-$('save-settings').addEventListener('click', () => {
+async function showKeepStatus() {
+  if (!settings.orsKey) { $('keep-status').textContent = ''; return; }
+  const persistent = await askForPersistence();
+  $('keep-status').textContent = [
+    'La chiave è salvata in tre punti di questo telefono: se iOS ne cancella uno, la ripristino dagli altri.',
+    isInstalled()
+      ? 'Stai usando l’app dalla Home: iOS la conserva più a lungo.'
+      : 'Stai usando Safari: aggiungi l’app alla schermata Home e apri sempre quella, altrimenti iOS può cancellare la chiave dopo pochi giorni.',
+    persistent === false ? 'iOS non ha concesso la memoria permanente.' : '',
+  ].filter(Boolean).join(' ');
+}
+
+$('save-settings').addEventListener('click', async () => {
   try {
     persist({ orsKey: $('orsKey').value });
+    await saveEverywhere(settings.orsKey, browserStores());
+    showKeepStatus();
     applyTariff($('eurPerKWh').value);
     setStatus('Salvato su questo telefono.', false, 'settings-status');
   } catch (err) {
@@ -279,4 +294,13 @@ $('save-settings').addEventListener('click', () => {
 
 loadStations();
 if (!settings.orsKey) setStatus('Per iniziare, inserisci la chiave gratuita nelle Impostazioni.');
+// Se iOS ha cancellato la chiave da una memoria, la si recupera dalle altre.
+recoverKey(settings.orsKey, browserStores()).then(({ key, recovered }) => {
+  if (key !== settings.orsKey) {
+    persist({ orsKey: key });
+    $('orsKey').value = key;
+  }
+  if (recovered) setStatus('Chiave ritrovata: iOS l’aveva cancellata e l’ho ripristinata.');
+  showKeepStatus();
+});
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
