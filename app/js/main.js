@@ -4,7 +4,8 @@ import { createOrs } from './ors.js';
 import { planAllRoutes, chargeCost } from './trip.js';
 import { loadSettings, saveSettings, parseNumber, toWholePercent, LIMITS } from './store.js';
 import { createMap } from './map.js';
-import { recoverKey, saveEverywhere, browserStores, askForPersistence, isInstalled } from './keep.js';
+import { recoverKey, saveEverywhere, keyToApply, browserStores, askForPersistence, isInstalled } from './keep.js';
+import { runDiagnostics } from './diag.js';
 import { h, renderResults, renderDetail, date, km, duration } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
@@ -294,13 +295,22 @@ $('save-settings').addEventListener('click', async () => {
 
 loadStations();
 if (!settings.orsKey) setStatus('Per iniziare, inserisci la chiave gratuita nelle Impostazioni.');
-// Se iOS ha cancellato la chiave da una memoria, la si recupera dalle altre.
-recoverKey(settings.orsKey, browserStores()).then(({ key, recovered }) => {
-  if (key !== settings.orsKey) {
-    persist({ orsKey: key });
-    $('orsKey').value = key;
+async function startMemory() {
+  // Prima la fotografia di com'erano le memorie all'apertura, poi il recupero.
+  try {
+    $('diag').replaceChildren(...(await runDiagnostics()).map((line) => h('li', {}, line)));
+  } catch (err) {
+    $('diag').replaceChildren(h('li', {}, `Diagnostica non riuscita: ${err.message}`));
   }
-  if (recovered) setStatus('Chiave ritrovata: iOS l’aveva cancellata e l’ho ripristinata.');
+  // Se iOS ha cancellato la chiave da una memoria, la si recupera dalle altre.
+  const { key, recovered } = await recoverKey(settings.orsKey, browserStores());
+  const found = keyToApply(settings.orsKey, key);
+  if (found) {
+    persist({ orsKey: found });
+    $('orsKey').value = found;
+    if (recovered) setStatus('Chiave ritrovata: iOS l’aveva cancellata e l’ho ripristinata.');
+  }
   showKeepStatus();
-});
+}
+startMemory();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
