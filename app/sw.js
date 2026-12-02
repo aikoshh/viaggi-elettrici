@@ -1,10 +1,10 @@
 // Prima la rete, poi la copia salvata. Solo i file dell'app e l'elenco stazioni:
 // mai risposte di openrouteservice né immagini della mappa.
-const CACHE = 'viaggi-elettrici-v1';
+const CACHE = 'viaggi-elettrici-v2';
 const FILES = [
   './', 'index.html', 'style.css', 'manifest.webmanifest',
   'js/main.js', 'js/ui.js', 'js/map.js', 'js/store.js', 'js/trip.js', 'js/ors.js', 'js/planner.js',
-  'js/geo.js', 'js/energy.js', 'js/models.js',
+  'js/geo.js', 'js/energy.js', 'js/models.js', 'js/keep.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'data/superchargers.json', 'data/LICENSE.txt',

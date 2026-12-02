@@ -41,3 +41,11 @@ test('ogni modello cita la fonte e ha dati coerenti col tempo 10-80% pubblicato'
     near(chargeMinutes(model, 10, 80, 350), model.minutes10to80, 2);
   }
 });
+
+test('il modello predefinito è la Model 3 Long Range AWD del 2024 (immatricolata a dicembre 2023)', () => {
+  const m = MODELS.find((x) => x.id === DEFAULT_MODEL_ID);
+  assert.match(m.source, /ev-database\.org\/car\/1992\//);
+  assert.deepEqual([m.usableKWh, m.massKg, m.maxChargeKW, m.minutes10to80], [75, 1899, 250, 27]);
+  assert.equal(m.whPerKm, 173); // media fra 149 Wh/km (clima mite) e 197 Wh/km (freddo) a 110 km/h
+  assert.doesNotMatch(m.note, /2021-2023/);
+});

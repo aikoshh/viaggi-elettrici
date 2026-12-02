@@ -12,7 +12,7 @@ export const DEFAULT_MODEL_ID = 'model3-lr-awd';
 
 export const MODELS = [
   { id: 'model3-rwd', name: 'Model 3 RWD', usableKWh: 60, whPerKm: 162, massKg: 1847, maxChargeKW: 175, minutes10to80: 24, curve: CURVE_175, source: ev('3403/Tesla-Model-3-RWD'), note: NOTE },
-  { id: 'model3-lr-awd', name: 'Model 3 Long Range AWD', usableKWh: 75, whPerKm: 189, massKg: 1919, maxChargeKW: 250, minutes10to80: 27, curve: CURVE_250, source: ev('1591/Tesla-Model-3-Long-Range-AWD'), note: `${NOTE} Valori della versione 2021-2023, la più prudente: dal 2023 i consumi indicati sono più bassi e alcune versioni hanno 79 kWh.` },
+  { id: 'model3-lr-awd', name: 'Model 3 Long Range AWD', usableKWh: 75, whPerKm: 173, massKg: 1899, maxChargeKW: 250, minutes10to80: 27, curve: CURVE_250, source: ev('1992/Tesla-Model-3-Long-Range-AWD'), note: `${NOTE} Versione 2024 (immatricolata da settembre 2023), 75 kWh utili.` },
   { id: 'model3-performance', name: 'Model 3 Performance', usableKWh: 79, whPerKm: 188, massKg: 1929, maxChargeKW: 250, minutes10to80: 28, curve: CURVE_250, source: ev('3332/Tesla-Model-3-Performance'), note: NOTE },
   { id: 'modely-rwd', name: 'Model Y RWD', usableKWh: 60, whPerKm: 196, massKg: 1981, maxChargeKW: 175, minutes10to80: 24, curve: CURVE_175, source: ev('3741/Tesla-Model-Y-RWD'), note: NOTE },
   { id: 'modely-lr-awd', name: 'Model Y Long Range AWD', usableKWh: 75, whPerKm: 208, massKg: 2054, maxChargeKW: 250, minutes10to80: 27, curve: CURVE_250, source: ev('1619/Tesla-Model-Y-Long-Range-AWD'), note: NOTE },

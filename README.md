@@ -43,7 +43,7 @@ Poi apri http://localhost:8001/.
 - Consumi, tempi di ricarica e costi sono stime. La batteria è considerata nuova; la curva di ricarica è
   approssimata; i consumi di riferimento sono la media delle prove di EV Database a 110 km/h.
   A 130 km/h si consuma di più.
-- La Model 3 Long Range usa i valori della versione 2021-2023. Model S e Model X mancano: non ho trovato dati.
+- La Model 3 Long Range AWD predefinita usa i valori della versione 2024 (75 kWh utili). Model S e Model X mancano: non ho trovato dati.
 - L'elenco delle stazioni viene da OpenStreetMap e può essere incompleto.
 - Una stazione può trovarsi sull'altro lato dell'autostrada: le soste scelte sono ricontrollate sulla strada.
 - Solo Italia.
